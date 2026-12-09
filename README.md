@@ -1,4 +1,4 @@
-# Radio Bootleg — Cultura de contrabando
+# Radio Bootleg 
 
 Revista cultural y radio independiente dedicada a la literatura, el cine, la música, el ensayo y el pensamiento.
 
