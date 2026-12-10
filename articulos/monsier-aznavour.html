@@ -32,9 +32,18 @@
   
     .lead-image figure{display:flex;flex-direction:column;align-items:center}
     .lead-image img{max-width:min(100%,520px);width:auto;max-height:750px;object-fit:contain}
-    .film-details{font:800 12px/1.9 Arial,Helvetica,sans-serif;letter-spacing:.04em;margin:0 0 2em;padding:18px 22px;border-left:3px solid var(--red);background:#e8e2d7}
-    .film-details span{display:block}
-    .film-details b{color:var(--red)}
+    .review-column{min-width:0}
+    .film-ficha{margin:0 0 42px;padding:27px 30px 29px;background:#e8e2d7;border:1px solid #c9c2b3;border-top:4px solid var(--red);font-family:Arial,Helvetica,sans-serif}
+    .film-ficha h2{margin:0 0 22px;font-size:11px;font-weight:900;letter-spacing:.19em;text-transform:uppercase;color:var(--red)}
+    .ficha-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:22px 30px}
+    .ficha-field{display:flex;flex-direction:column;gap:7px;min-width:0}
+    .ficha-label{font-size:10px;font-weight:900;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+    .ficha-value{font-size:16px;font-weight:750;line-height:1.45}
+    .ficha-rating{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+    .ficha-stars{white-space:nowrap;display:inline-flex;align-items:center;gap:2px;color:#d4a521;font-size:26px;line-height:1;letter-spacing:0}
+    .ficha-star-half{background:linear-gradient(to right,#d4a521 50%,#bdb5a8 50%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .ficha-score{font-size:15px;font-weight:900;color:var(--ink)}
+    @media(max-width:580px){.film-ficha{padding:21px 20px}.ficha-grid{grid-template-columns:1fr;gap:18px}}
   </style>
 </head>
 <body>
@@ -43,11 +52,11 @@
   <main>
     <section class="hero"><div class="wrap"><div class="eyebrow">Cine / Crítica</div><h1>Monsier Aznavour</h1><p class="dek">Una película que va de menos a más, contada a dos velocidades.</p><div class="meta"><span>10 de diciembre de 2026</span><span>Radio Bootleg / Cine</span></div></div></section>
     <section class="lead-image"><div class="wrap"><figure><img src="https://pathefilms-site-prod.s3.eu-west-3.amazonaws.com/media/uploads/cover/2024/08/21/7430e73c-0259-4487-acff-90661d041def-monsieur-aznavour-teaser-120x160-billing-300dpi.jpg" alt="Cartel de Monsieur Aznavour (2024), con tipografía roja y la silueta de Charles Aznavour con los brazos abiertos"><figcaption>Cartel de la película Monsieur Aznavour (2024).</figcaption></figure></div></section>
-    <section class="article"><div class="wrap article-grid"><aside><div class="rule"></div>CINE / CRÍTICA<br>2024<br><br><a href="../categorias/cine.html">← Volver a Cine</a></aside><article class="text"><div class="film-details"><span><b>Película:</b> Monsieur Aznavour</span><span><b>Director:</b> Mehdi Idir &amp; Grand Corps Malade</span><span><b>Año:</b> 2024</span></div><p>Monsieur Aznavour es un biopic de mucha altura, que va de menos a más. Esta película se nos presenta a dos velocidades: los hechos históricos más evidentes se pasarán de corrido a través de frenéticas transiciones, pero a la hora de mirar de cerca al personaje, la película tiene la pausa y el cuidado que merece.</p>
+    <section class="article"><div class="wrap article-grid"><aside><div class="rule"></div>CINE / CRÍTICA<br>2024<br><br><a href="../categorias/cine.html">← Volver a Cine</a></aside><div class="review-column"><section class="film-ficha" aria-label="Ficha técnica y valoración"><h2>Ficha técnica</h2><div class="ficha-grid"><div class="ficha-field"><span class="ficha-label">Película</span><span class="ficha-value">Monsieur Aznavour</span></div><div class="ficha-field"><span class="ficha-label">Año</span><span class="ficha-value">2024</span></div><div class="ficha-field"><span class="ficha-label">Dirección</span><span class="ficha-value">Mehdi Idir &amp; Grand Corps Malade</span></div><div class="ficha-field"><span class="ficha-label">Mi nota</span><div class="ficha-rating" aria-label="4,5 de 5 estrellas"><span class="ficha-stars" aria-hidden="true"><span>★★★★</span><span class="ficha-star-half">★</span></span><span class="ficha-score">4,5 / 5</span></div></div></div></section><article class="text"><p>Monsieur Aznavour es un biopic de mucha altura, que va de menos a más. Esta película se nos presenta a dos velocidades: los hechos históricos más evidentes se pasarán de corrido a través de frenéticas transiciones, pero a la hora de mirar de cerca al personaje, la película tiene la pausa y el cuidado que merece.</p>
 <p>Es diferencial por lo tanto, tanto a nivel de guion, como a nivel técnico. Sus breves transiciones surrealistas consiguen transmitir emociones sin recrearse en lo onírico. Y la evolución pausada del personaje principal te hacen conectar profundamente con este POV hacia la gloria.</p>
 <p>Y al final, esta película nos habla de un mensaje muy manido. Sobre cómo la obsesión por el éxito puede aparejar dejar de lado a los más queridos. El resultado no es una película distinta en contenido, pero sí un gran trabajo de todo un equipo al que no se le puede pedir más. La edición es de matrícula de honor.</p>
 <p>Inspirada en hechos reales, la realidad es que la película da a entender un posible suicidio del hijo de Aznavour que no parece ser ni mucho menos, la versión mas probable, pues oficinalmente acaeció una sobredosis de drogas. Pero nos estamos acostumbrando a biopics cada vez más libres en pro del arte, en la línea de The Brutalist y Marty Supreme.</p>
-<p>Yo a nivel personal, no conocía a este cantante. Pero nunca es tarde para profundizar en la canción francesa.</p></article></div></section>
+<p>Yo a nivel personal, no conocía a este cantante. Pero nunca es tarde para profundizar en la canción francesa.</p></article></div></div></section>
     <section class="more"><div class="wrap"><div class="kicker">MÁS EN LA REVISTA</div><h2>Una radio para leer.<br>Una revista para escuchar.</h2><a class="underlink" href="../index.html#revista">Volver a la revista ↗</a></div></section>
   </main>
   <footer><div class="wrap"><div class="footer-top"><div class="footer-big">BOOT<br>LEG.</div><div class="footer-right"><p>Una radio para leer. Una revista para escuchar.</p></div></div><div class="footer-base">RADIO BOOTLEG · REVISTA Y RADIO INDEPENDIENTE · 2026</div></div></footer>
