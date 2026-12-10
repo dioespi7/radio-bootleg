@@ -31,11 +31,12 @@
     footer{background:var(--red);color:var(--paper);padding:42px 0 24px} .footer-top{display:flex;justify-content:space-between;gap:20px;align-items:end;padding-bottom:32px} .footer-big{font-size:clamp(68px,10vw,122px);line-height:.82;letter-spacing:-.1em;font-weight:900} .footer-right p{font:italic 22px Georgia,serif;max-width:280px;margin:0} .footer-base{border-top:1px solid rgba(255,255,255,.45);padding-top:18px;font-size:10px;letter-spacing:.13em;text-transform:uppercase}
     @media(max-width:820px){.article-grid{grid-template-columns:1fr} aside{order:2} .lead-image{padding-top:26px} }
     @media(max-width:580px){.wrap{width:min(100% - 28px,1180px)} .header-inner{height:64px} .nav{gap:12px;font-size:9px} .topbar .right{display:none} h1{font-size:clamp(44px,12vw,68px)} .dek{font-size:20px} .text{font-size:19px} .footer-top{display:block} .footer-right p{margin-top:14px} }
-  </style>
+  @media(max-width:580px){.header-inner{height:auto;min-height:64px;flex-wrap:wrap;padding:10px 0}.header-inner .nav{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:10px;width:100%;padding-bottom:8px}}
+</style>
 </head>
 <body>
   <div class="topbar"><div class="wrap"><span>Radio Bootleg</span><span class="right">Revista / Música / Ensayo</span></div></div>
-  <header><div class="wrap header-inner"><a class="logo" href="../index.html#inicio"><span class="logo-mark">B</span><span class="logo-type">BOOTLEG<small>RADIO & REVISTA</small></span></a><nav class="nav"><a href="../index.html#portada">Portada</a><a href="../index.html#revista">Revista</a><a href="../index.html#radio">Radio</a></nav></div></header>
+  <header><div class="wrap header-inner"><a class="logo" href="../index.html#inicio"><span class="logo-mark">B</span><span class="logo-type">BOOTLEG<small>RADIO & REVISTA</small></span></a><nav class="nav" aria-label="Navegación principal"><a href="../index.html#portada">Portada</a><a href="../index.html#revista">Revista</a><a href="../categorias/podcast.html">Podcast</a><a href="../index.html#manifiesto">Nosotros</a></nav></div></header>
   <main>
     <section class="hero"><div class="wrap"><div class="eyebrow">Música / Ensayo</div><h1>Fenomenología de Savile Row 3</h1><p class="dek">«No fue solo una despedida, fue también un regreso».</p><div class="meta"><span>Por Dío Muñoz</span><span>3 de noviembre de 2026</span><span>Radio Bootleg / Revista</span></div></div></section>
     <section class="lead-image"><div class="wrap"><figure><img src="../assets/rooftop-concert.jpg" alt="The Beatles tocando en el Rooftop Concert de Savile Row, en Londres, en enero de 1969"><figcaption>El concierto de la azotea, en Savile Row 3, convertido aquí en imagen de cabecera del ensayo.</figcaption></figure></div></section>
