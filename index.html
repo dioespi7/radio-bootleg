@@ -64,14 +64,14 @@
     .cta.secondary:hover{background:var(--ink);color:var(--paper)}
     .hero-art{display:grid;place-items:center;position:relative;min-width:0}
     .hero-art .outline-label{position:absolute;right:0;top:63px;font-size:10px;letter-spacing:.22em;font-weight:900;writing-mode:vertical-rl}
-    .disc{width:min(92%,510px);aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle at center,#1a1918 0 2px,#272522 3px 5px,#1a1918 6px 9px);display:grid;place-items:center;box-shadow:20px 26px 0 #00000008,1px 1px 2px #0006;position:relative;transform:rotate(-12deg);animation:rotateIn 1s var(--easing) both}
+    .disc{width:min(92%,510px);aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle at center,#1a1918 0 2px,#272522 3px 5px,#1a1918 6px 9px);display:grid;place-items:center;box-shadow:20px 26px 0 #00000008,1px 1px 2px #0006;position:relative;transform:rotate(-12deg);animation:rotateIn 1.8s cubic-bezier(.35,.15,.25,1) 1 both}
     .disc:after{content:"";position:absolute;inset:12px;border-radius:50%;border:1px solid #a5a1962a}
     .disc-center{container-type:inline-size;width:42%;aspect-ratio:1;background:var(--red);border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--paper);border:5px solid var(--paper);box-shadow:0 0 0 9px #a52b23}
     .disc-center strong{display:block;font-weight:900;font-size:clamp(16px,17cqw,40px);letter-spacing:-.035em;line-height:1;white-space:nowrap}
     .disc-center small{font-size:9px;letter-spacing:.16em;font-weight:800;line-height:1.55}
     .disc-center:after{content:"";width:9px;height:9px;display:block;border-radius:50%;background:var(--ink);position:absolute}
     .hero-stamp{position:absolute;bottom:85px;right:0;transform:rotate(10deg);border:3px double var(--red);padding:12px 14px;background:var(--paper);font-size:11px;line-height:1.2;letter-spacing:.13em;text-align:center;font-weight:900;color:var(--red)}
-    @keyframes rotateIn{from{opacity:0;transform:rotate(-40deg) scale(.91)}to{opacity:1;transform:rotate(-12deg) scale(1)}}
+    @keyframes rotateIn{from{transform:rotate(-372deg)}to{transform:rotate(-12deg)}}
     .ticker{background:var(--red);color:var(--paper);border-bottom:1px solid var(--ink);overflow:hidden}
     .ticker-inner{display:flex;justify-content:space-between;gap:20px;padding-block:13px;white-space:nowrap;font-size:11px;font-weight:900;letter-spacing:.12em}
     .ticker-inner a:not(:last-child):after{content:'✳';font-size:12px;margin-left:20px;color:#dfb6a6}
