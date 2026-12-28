@@ -10,6 +10,12 @@ El proyecto actual es una web estática (HTML, CSS y JavaScript), alojada en Ver
 
 Antes de conectar Vercel a GitHub, hay que importar y verificar los archivos reales del sitio. La web que está publicada no debe sustituirse con una versión incompleta.
 
+## Firmas y miniaturas
+
+- Firma el artículo una sola vez en la cabecera con «Por Nombre Apellidos». No repitas la firma al final.
+- Bajo la imagen y antes del título de cada miniatura, usa «Publicado · DD.MM.AAAA · Nombre Apellidos». Copia el nombre de la cabecera y deja la sección en la etiqueta de la imagen.
+- Mantén el mismo subtítulo en el artículo, la portada, las miniaturas y los metadatos.
+
 ## Trabajo en equipo
 
 - Crear ramas para cada modificación.
