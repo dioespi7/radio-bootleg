@@ -12,6 +12,10 @@ Antes de conectar Vercel a GitHub, hay que importar y verificar los archivos rea
 
 ## Firmas y miniaturas
 
+- Firma los textos propios de Pablo Abril Martí con su nombre completo. Respeta las firmas de otros autores.
+- Sigue la cabecera de You Can See Everything. Bajo el subtítulo incluye la firma, la fecha y «Radio Bootleg / Sección».
+- Todas las secciones forman parte de Revista. Publica cada artículo en Revista y en su propia sección, con los más recientes primero. Destaca el último en portada y conserva los anteriores en Revista y en sus secciones.
+
 - Firma el artículo una sola vez en la cabecera con «Por Nombre Apellidos». No repitas la firma al final.
 - Bajo la imagen y antes del título de cada miniatura, usa «Publicado · DD.MM.AAAA · Nombre Apellidos». Copia el nombre de la cabecera y deja la sección en la etiqueta de la imagen.
 - Mantén el mismo subtítulo en el artículo, la portada, las miniaturas y los metadatos.
